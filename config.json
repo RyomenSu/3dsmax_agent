@@ -1,0 +1,6 @@
+{
+  "api_key": "",
+  "model": "claude-haiku-4-5",
+  "max_tokens": 8192,
+  "auto_execute": false
+}
